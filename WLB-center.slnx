@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="API/API.csproj" />
+  <Project Path="Application/WLBCenter.Application.csproj" />
+  <Project Path="Domain/WLBCenter.Domain.csproj" />
+  <Project Path="Infrastructure/WLBCenter.Infrastructure.csproj" />
+  <Project Path="WLBCenter.Blazor/WLBCenter.Blazor.csproj" />
+</Solution>
